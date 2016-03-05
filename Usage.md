@@ -1,5 +1,7 @@
 Functionality and class API are similar to Laravel.
 
+Each config value will be prefixed by the filename.
+
 ```php
 <?php
 
