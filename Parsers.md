@@ -1,11 +1,28 @@
 Parsers are simple classes which can read different file formats using inbuilt PHP functions. File formats are recognized by the file extension.
 
 ### Supported File Extensions
-- [php](/tests/data/parsers/a.php)
-- [json](/tests/data/parsers/a.json)
-- [ini](/tests/data/parsers/a.ini)
-- [xml](/tests/data/parsers/a.xml)
-- [yaml](/tests/data/parsers/a.yaml) or [yml](/tests/data/parsers/a.yml) (requires [symfony yaml parser](https://symfony.com/doc/current/components/yaml/introduction.html#installation))
+- php
+- json
+- ini
+- xml
+- yaml or yml (requires [symfony yaml parser](https://symfony.com/doc/current/components/yaml/introduction.html#installation))
+
+> **Note:** `ini` and `xml` parsers only support `string` and `array` values. Other types like `bool`, `null`, `int`, `float` are converted to string values.
+
+|value|ini|xml|
+|---|---|---|
+|true|'1'|'true'|
+|false|''|'false'|
+|null|''|'null'|
+|1|'1'|'1'|
+|2.3|'2.3'|'2.3'|
+|yes|'1'|'yes'|
+|no|''|'no'|
+|on|'1'|'on'|
+|off|''|'off'|
+|none|''|'none'|
+
+See parser tests for more details.
 
 ### Custom Parsers
 
