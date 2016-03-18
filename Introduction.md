@@ -3,4 +3,4 @@ Phig is a PHP Config library.
 Functionality and class API are similar to Laravel.
 
 ### Supported File Extensions
-See [[Parsers]].
+See [[Extensions and Parsers]].
