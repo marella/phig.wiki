@@ -6,5 +6,5 @@
     - [[Environment Configuration]]
     - [[Read Operations]]
     - [[Write Operations]]
-    - [[Parsers]]
+    - [[Extensions and Parsers]]
 - [[Testing]]
