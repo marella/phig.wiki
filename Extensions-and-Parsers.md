@@ -1,6 +1,4 @@
-Parsers are simple classes which can read different file formats using inbuilt PHP functions. File formats are recognized by the file extension.
-
-### Supported File Extensions
+## Supported File Extensions
 - php
 - json
 - ini
@@ -24,9 +22,17 @@ Parsers are simple classes which can read different file formats using inbuilt P
 
 See parser tests for more details.
 
-### Custom Parsers
+### getSupportedExtensions ()
 
-A parser has to implement the `ParserInterface`. You can use an inbuilt parser for different extensions or create your own.
+Get supported file extensions.
+
+```php
+$extensions = $loader->getSupportedExtensions();
+```
+
+## Parsers
+
+Parsers are simple classes which can read different file formats using inbuilt PHP functions. File formats are recognized by the file extension. You can use an inbuilt parser for different extensions or create your own. A parser has to implement the `ParserInterface`.
 
 ```php
 use Phig\Contracts\ParserInterface;
@@ -35,7 +41,7 @@ class CustomParser implements ParserInterface
 {
     public function parse($path)
     {
-        // parse the file and return the output
+        // parse file and return data
     }
 }
 ```
